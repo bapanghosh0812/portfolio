@@ -548,19 +548,9 @@ function initBotDrag() {
   btn.addEventListener("dragstart", (e) => e.preventDefault());
 }
 
-/* --------------------------------------------- footer timepiece (lazy) */
-function initTimepiece() {
-  const el = $("[data-timepiece]");
-  if (!el) return;
-  const load = () => import("./timepiece.js").then((m) => m.start(el)).catch(() => {});
-  if (!("IntersectionObserver" in window)) return load();
-  const io = new IntersectionObserver((en) => { if (en.some((e) => e.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: "800px 0px" });
-  io.observe(el);
-}
-
 /* ------------------------------------------------------------------- boot */
 function boot() {
-  const steps = [initTheme, initHeader, initMenu, initReveal, initCounters, initTyped, initPointerFx, initFilters, initLightbox, initContactDetails, initContactForm, initGithub, initBotTriggers, initBotDrag, initPalette, initLogoVideo, initTimepiece, initBackground];
+  const steps = [initTheme, initHeader, initMenu, initReveal, initCounters, initTyped, initPointerFx, initFilters, initLightbox, initContactDetails, initContactForm, initGithub, initBotTriggers, initBotDrag, initPalette, initLogoVideo, initBackground];
   for (const s of steps) { try { s(); } catch (err) { console.error(`[portfolio] ${s.name} failed`, err); } }
   console.log("%cBapan Ghosh%c — Full-Stack & Cross-Platform Developer\nLike what you see? Let's talk → %s/#contact", "font:600 22px Georgia,serif;color:#D4AF37", "font:13px system-ui;color:#A69F8D", location.origin);
 }

@@ -1,5 +1,4 @@
 import { esc, icon, brand, enc, jsonLd, assets } from "./lib.mjs";
-import { watchSvg } from "./timepiece.mjs";
 
 const NAV = [
   ["about", "About"],
@@ -128,14 +127,10 @@ function footer({ data, home }) {
         <button class="btn btn--ghost" type="button" data-bot-open>${icon("message-circle")}<span>Ask Mini Bapan</span></button>
       </div>
     </div>
-    <div class="timepiece" data-timepiece>
-      <div class="watch">${watchSvg()}</div>
-      <div class="datebar" role="group" aria-label="Today's date">
-        <img class="datebar__art" src="/assets/img/timepiece/datebar.webp" width="992" height="408" alt="" loading="lazy" decoding="async">
-        <time class="datebar__date" data-tp-date></time>
-        <span class="datebar__day" data-tp-day></span>
-      </div>
-    </div>
+    <figure class="timepiece">
+      <img class="clockcard" src="/api/clock.svg" width="490" height="210" alt="Bapan's local time in India, live clock" loading="lazy" decoding="async">
+      <figcaption class="clockcard__cap">◆ Live · Bapan's local time · Bankura, India (IST) ◆</figcaption>
+    </figure>
     <div class="footer__grid">
       <div class="footer__brand">
         <span class="logo footer__logo" aria-hidden="true"><video class="logo__video" muted playsinline preload="none" disablepictureinpicture poster="/assets/brand/logo-full-poster.webp" data-src="/assets/brand/logo-full.mp4" width="160" height="160"></video></span>
@@ -155,7 +150,7 @@ function footer({ data, home }) {
       <div>
         <h3>Resources</h3>
         <a href="/Bapan_Ghosh_Resume.pdf" target="_blank" rel="noopener">${icon("file-text")}<span>Résumé (PDF)</span></a>
-        <a href="${esc(p.socials.find((s) => s.id === "googleplay").url)}" target="_blank" rel="noopener noreferrer">${brand("googleplay")}<span>Rescuen on Google Play</span></a>
+        <a href="${esc(p.socials.find((s) => s.id === "googleplay").url)}" target="_blank" rel="noopener noreferrer">${brand("googleplay")}<span>RESCUEN on Google Play</span></a>
         <button type="button" data-bot-open>${icon("bot")}<span>Ask Mini Bapan</span></button>
         <button type="button" data-report>${icon("bug")}<span>Report an issue</span></button>
       </div>

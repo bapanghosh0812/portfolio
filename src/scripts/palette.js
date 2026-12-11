@@ -36,7 +36,7 @@ function collect() {
     { g: "Profiles", label: "GitHub", icon: "code", run: () => window.open("/github", "_blank", "noopener") },
     { g: "Profiles", label: "LinkedIn", icon: "user", run: () => window.open("/linkedin", "_blank", "noopener") },
     { g: "Profiles", label: "LeetCode", icon: "terminal", run: () => window.open("/leetcode", "_blank", "noopener") },
-    { g: "Profiles", label: "Rescuen on Google Play", icon: "smartphone", run: () => window.open("/rescuen", "_blank", "noopener") },
+    { g: "Profiles", label: "RESCUEN on Google Play", icon: "smartphone", run: () => window.open("/rescuen", "_blank", "noopener") },
   );
   return list;
 }

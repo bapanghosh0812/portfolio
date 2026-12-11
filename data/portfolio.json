@@ -3,7 +3,7 @@
     "url": "https://bapanghosh.netlify.app",
     "name": "Bapan Ghosh",
     "title": "Bapan Ghosh — Full-Stack & Cross-Platform Developer",
-    "description": "Full-stack & cross-platform developer (B.Tech IT, Class of 2027). Co-creator of Rescuen, live on Google Play. {projects} projects across React, Next.js, Node.js, React Native, Kotlin, Java & AI. Open to full-time roles and internships.",
+    "description": "Full-stack & cross-platform developer (B.Tech IT, Class of 2027). Project lead of RESCUEN, live on Google Play. {projects} projects across React, Next.js, Node.js, React Native, Kotlin, Java & AI. Open to full-time roles and internships.",
     "ogImage": "/assets/og/home.jpg",
     "ogImageAlt": "Bapan Ghosh — Full-Stack & Cross-Platform Developer. Live on Google Play, 2 internships, {projects} projects.",
     "locale": "en_IN",
@@ -26,7 +26,7 @@
       "Kubernetes",
       "AWS",
       "AI",
-      "Rescuen",
+      "RESCUEN",
       "Portfolio",
       "Internship",
       "B.Tech IT",
@@ -49,10 +49,10 @@
       "AI Product Engineer",
       "DevOps Enthusiast"
     ],
-    "intro": "I build complete products — refined interfaces, Android and TV apps, secure real-time APIs and cloud deployments. Co-creator of Rescuen, a personal-safety app live on Google Play.",
+    "intro": "I build complete products — refined interfaces, Android and TV apps, secure real-time APIs and cloud deployments. Project lead of RESCUEN, a community-powered personal safety app live on Google Play.",
     "about": [
       "I'm a final-year B.Tech Information Technology student at Bengal College of Engineering and Technology, Durgapur (Class of 2027) — and a developer who loves shipping things end to end: the interface, the mobile client, the API, the database and the deployment.",
-      "I co-built and launched Rescuen on the Google Play Store, where I owned the Android app — React Native with custom Kotlin native modules for lock-screen SOS. Since then I've built a verified campus network with WebRTC live video, an offline-capable UPI engine on Android StrongBox and Go, a Fire TV storytelling app on Amazon Bedrock, and AI products on Angular, React and Next.js.",
+      "I led RESCUEN, our three-person final-year project, and took it live on Google Play. I owned the real-time SOS engine, backend and security: Cloud Functions, geohash proximity search, Firestore rules tested by 59 attacks and a native Kotlin layer for lock-screen SOS. Since then I've built a verified campus network with WebRTC live video, an offline-capable UPI engine on Android StrongBox and Go, a Fire TV storytelling app on Amazon Bedrock, and AI products on Angular, React and Next.js.",
       "Security, performance and accessibility matter to me as much as looks — rate limits, CSP, tests and Lighthouse scores are part of “done”. I'm open to full-time SDE and full-stack roles as well as internships, where I can ship real features and learn from great engineers."
     ],
     "location": "Bankura, West Bengal, India",
@@ -109,7 +109,7 @@
       {
         "id": "googleplay",
         "label": "Google Play",
-        "handle": "Rescuen",
+        "handle": "RESCUEN",
         "url": "https://play.google.com/store/apps/details?id=com.officialrescuen.app"
       }
     ],
@@ -192,11 +192,11 @@
       "text": "From hardware-attested offline payments and a Fire TV multi-agent story engine to an Angular 22 AI product studio — each one tested, secured and documented."
     },
     {
-      "period": "2026",
+      "period": "2025 – 2026",
       "type": "launch",
-      "title": "Co-creator & Android lead — Rescuen",
-      "org": "Live on Google Play",
-      "text": "Built and shipped the production Android app as a two-person team: Kotlin native lock-screen triggers, a 1 km geohash community radar, background GPS and a Gemini safety assistant."
+      "title": "Project lead — RESCUEN",
+      "org": "Final-year project · Live on Google Play",
+      "text": "Led a three-person team and owned Phase 1, the real-time SOS engine, backend and security: the geohash 1 km radar, exactly-once SOS delivery, Firestore rules tested by 59 attacks, the native Kotlin layer and Play Store publishing."
     },
     {
       "period": "Aug 2025 – Nov 2025",
@@ -271,7 +271,7 @@
         "College Campus",
         "WEARSUPER",
         "Cachet",
-        "Rescuen"
+        "RESCUEN"
       ]
     },
     {
@@ -285,9 +285,8 @@
         "Flutter"
       ],
       "usedIn": [
-        "Rescuen (Google Play)",
-        "Fortress UPI",
-        "CutSlot"
+        "RESCUEN (Google Play)",
+        "Fortress UPI"
       ]
     },
     {
@@ -319,7 +318,7 @@
         "Python ML (TensorFlow, OpenCV)"
       ],
       "usedIn": [
-        "Rescuen",
+        "RESCUEN",
         "M-Chat",
         "ColorCraft",
         "Storyloom"
@@ -364,9 +363,9 @@
   "projects": [
     {
       "slug": "rescuen",
-      "name": "Rescuen",
-      "tagline": "Personal safety, one tap away.",
-      "kind": "Android app · Team of two",
+      "name": "RESCUEN",
+      "tagline": "The ultimate safety, one hold away.",
+      "kind": "Android app · Team of three",
       "category": [
         "mobile",
         "ai"
@@ -374,31 +373,31 @@
       "tier": "featured",
       "year": "2026",
       "status": "Live on Google Play",
-      "role": "Co-creator & Android lead — I built the Android app; my teammate owned the backend and cloud.",
-      "summary": "A community-powered emergency app: one hold of the SOS button alerts family, the police and every Rescuen user within 1 km — while recording evidence, even with the screen locked.",
+      "role": "Project lead. I owned Phase 1, the real-time SOS engine, backend and security. Durgadas Karmakar built RESCUEN AI and the website; Jayashree Mondal built the mobile app experience.",
+      "summary": "A community-powered personal safety app for India. Hold one button for two seconds and RESCUEN texts your live location to your family, alerts every RESCUEN user within 1 km, sounds a siren and starts recording evidence that can't be deleted from your phone.",
       "metrics": [
         {
-          "value": "1-tap",
-          "label": "SOS alerts"
+          "value": "2 s",
+          "label": "hold to SOS"
         },
         {
           "value": "1 km",
           "label": "community radar"
         },
         {
-          "value": "6",
-          "label": "Indian languages"
+          "value": "59",
+          "label": "security attacks blocked"
         }
       ],
       "highlights": [
-        "One-tap (hold) SOS — SMS to family and emergency services (112), plus instant FCM alerts to nearby Rescuen users.",
-        "1 km community radar built on geohash proximity queries.",
-        "Live location through an Android foreground service, so SOS keeps running with the screen off.",
-        "Follow-Me safe-journey mode — a dead-man's switch asks “Are you safe?” on unexpected stops and escalates to SOS.",
-        "PIN-locked Evidence Vault recording front and rear camera video with audio to owner-only cloud storage.",
-        "Gemini-powered safety assistant with function calling to guide users and trigger SOS.",
-        "Custom Kotlin native module for triple volume-key SOS and lock-screen wake, bridged into React Native.",
-        "Google Sign-In and phone-OTP onboarding, with the UI in six Indian languages."
+        "SOS three ways: a 2-second hold, volume UP 3 times or the power button 4 times, even with the app closed or the screen off.",
+        "I designed the end-to-end SOS pipeline: SMS to family (and 112) first, then a callable + trigger broadcast with exactly-once delivery.",
+        "1 km community radar on geohash proximity search, so only phones really within 1 km ring and an old position never does.",
+        "Hero Mode: nearby users tap “I am going to help” and the person in danger sees them approaching on the map.",
+        "Evidence vault: video and audio upload during the SOS to create-only storage that can't be erased from a seized phone.",
+        "Native Kotlin layer for button SOS, wake lock and lock-screen alerts, bridged into React Native.",
+        "Firestore and Storage rules built on ownership and tested by 59 automated attacks, plus App Check (Play Integrity).",
+        "Cloud Functions, FCM delivery, release engineering and Play Store publishing."
       ],
       "architecture": {
         "flow": [
@@ -445,22 +444,21 @@
         "React Native",
         "TypeScript",
         "Kotlin",
-        "Firebase Auth",
-        "Cloud Firestore",
         "Cloud Functions",
-        "Cloud Messaging (FCM)",
+        "Cloud Firestore",
         "Cloud Storage",
+        "Cloud Messaging (FCM)",
+        "Firebase Auth",
         "App Check",
         "Google Gemini API",
-        "Google Maps",
         "Geohash",
         "VisionCamera",
         "Notifee",
-        "Jest"
+        "Firebase Emulator Suite"
       ],
       "links": {
         "store": "https://play.google.com/store/apps/details?id=com.officialrescuen.app",
-        "live": "https://rescuen-web.netlify.app/",
+        "live": "https://rescuen.co.in",
         "code": "https://github.com/bapanghosh0812/RESCUEN"
       },
       "cover": "rescuen",
@@ -1116,6 +1114,83 @@
       "hidden": true
     },
     {
+      "slug": "halcyon",
+      "name": "Halcyon",
+      "tagline": "The sky, interpreted.",
+      "kind": "Installable AI weather app (PWA)",
+      "category": [
+        "web",
+        "ai"
+      ],
+      "tier": "more",
+      "year": "2026",
+      "status": "Live",
+      "summary": "An installable, offline-first weather app that turns hyper-local forecasts into plain-language decisions, corrects them with live station readings and adds a built-in weather concierge.",
+      "highlights": [
+        "Insight engine that writes a daily brief, flags risks and scores nine everyday activities with their best time window.",
+        "Live station correction: “now” comes from the nearest airport weather station, and in India the official CPCB air-quality reading.",
+        "Halcyon AI: an on-device engine answers offline, with a cloud model through a secure server function when configured.",
+        "Installs to the home screen, works offline with the last forecast and sends Web Push weather alerts.",
+        "One Cloudflare Worker for the AI gateway, stations, alerts and weather pages in 30 languages, covered by 510 unit tests."
+      ],
+      "architecture": {
+        "flow": [
+          {
+            "t": "React 19 PWA",
+            "s": "TypeScript · Vite",
+            "i": "smartphone"
+          },
+          {
+            "t": "Cloudflare Worker",
+            "s": "AI gateway · alerts · pages",
+            "i": "server"
+          },
+          [
+            {
+              "t": "Open-Meteo",
+              "s": "forecast · air quality",
+              "i": "cloud"
+            },
+            {
+              "t": "METAR + CPCB",
+              "s": "live stations",
+              "i": "radio"
+            },
+            {
+              "t": "Halcyon AI",
+              "s": "on-device + cloud",
+              "i": "bot"
+            }
+          ]
+        ]
+      },
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "TanStack Query",
+        "Zustand",
+        "PWA (Workbox)",
+        "Cloudflare Workers",
+        "Workers KV",
+        "Web Push",
+        "Vitest",
+        "GitHub Actions"
+      ],
+      "links": {
+        "live": "https://halcyonweather.com",
+        "code": "https://github.com/bapanghosh0812/halcyon-weather"
+      },
+      "cover": "halcyon",
+      "aliases": [
+        "halcyon",
+        "weather",
+        "weather app",
+        "pwa",
+        "forecast"
+      ]
+    },
+    {
       "slug": "m-chat",
       "name": "M-Chat",
       "tagline": "One workspace, every frontier model.",
@@ -1421,9 +1496,9 @@
     },
     {
       "slug": "rescuen-web",
-      "name": "Rescuen Web",
-      "tagline": "The official home of Rescuen.",
-      "kind": "Next.js 15 platform",
+      "name": "RESCUEN Web",
+      "tagline": "The official website of RESCUEN.",
+      "kind": "Next.js 16 website · Team of three",
       "category": [
         "web",
         "ai"
@@ -1431,28 +1506,28 @@
       "tier": "more",
       "year": "2026",
       "status": "Live",
-      "summary": "The official website for Rescuen — passwordless phone-OTP login, a live AI safety assistant, a real contact centre that emails and auto-replies, and a secure serverless backend.",
+      "summary": "The official website of RESCUEN: it explains the app, runs the Help Centre, free safety guides for India, RESCUEN AI on the web and donations, in six languages, on Cloudflare Workers.",
       "highlights": [
-        "Passwordless phone → OTP login (Firebase, invisible reCAPTCHA), verified server-side with the Firebase Admin SDK.",
-        "AI safety assistant on Google Gemini, running server-side so keys never reach the browser.",
-        "Contact centre that emails straight to Gmail and sends the sender an instant branded auto-reply (Nodemailer).",
-        "CSP and security headers, rate limiting, zod validation, a honeypot and server-only secrets; full legal and trust pages with JSON-LD."
+        "Help Centre, safety guides for India and an emergency-number directory, in six languages.",
+        "RESCUEN AI on the web (Gemini) with a 46-topic knowledge base it falls back to when the AI service is down.",
+        "Donations through Razorpay, with every payment re-checked and a receipt e-mailed exactly once.",
+        "Strict CSP, rate limits and Zod validation on every API call, tested by 14 groups of attacks (600+ checks)."
       ],
       "stack": [
-        "Next.js 15",
+        "Next.js 16",
         "React 19",
         "TypeScript",
         "Tailwind CSS",
-        "Framer Motion",
-        "Firebase Auth",
-        "Firebase Admin SDK",
+        "Cloudflare Workers",
+        "OpenNext",
+        "Cloudflare KV",
         "Google Gemini",
-        "Nodemailer",
-        "Zod",
-        "Netlify"
+        "Razorpay",
+        "Firebase Auth",
+        "Zod"
       ],
       "links": {
-        "live": "https://rescuen-web.netlify.app/",
+        "live": "https://rescuen.co.in",
         "code": "https://github.com/bapanghosh0812/rescuen-web"
       },
       "cover": "rescuen-web",
@@ -1460,7 +1535,8 @@
         "rescuen web",
         "rescuen website",
         "rescuen site"
-      ]
+      ],
+      "role": "Team project. The website and RESCUEN AI were Durgadas Karmakar's phase; as project lead I built the backend it talks to."
     },
     {
       "slug": "ghoshkart",
@@ -1582,7 +1658,7 @@
       ],
       "tier": "archive",
       "year": "2025",
-      "status": "Source",
+      "status": "Live demo",
       "summary": "OpenCV finds each face in a live webcam feed and a MobileNetV2 transfer-learning model classifies mask / no mask.",
       "highlights": [
         "Transfer learning on MobileNetV2 (ImageNet weights) with a custom dense head and data augmentation.",
@@ -1598,6 +1674,7 @@
         "scikit-learn"
       ],
       "links": {
+        "live": "https://face-mask-detection-by-bapanghosh.netlify.app/",
         "code": "https://github.com/bapanghosh0812/Face_mask_detection"
       },
       "aliases": [
@@ -1611,22 +1688,22 @@
     {
       "slug": "cutslot",
       "name": "CutSlot",
-      "tagline": "Salon chairs, booked by the slot.",
-      "kind": "Flutter booking app",
+      "tagline": "A salon booking app, planned and on pause.",
+      "kind": "Planned Flutter app · Paused",
       "category": [
         "mobile"
       ],
       "tier": "archive",
       "year": "2026",
-      "status": "Source",
-      "summary": "A salon-partner app in Flutter for managing chair availability, time slots and customer bookings.",
+      "status": "Planned · Paused",
+      "summary": "A salon booking app: customers book a chair slot and salons manage their availability. Planning is underway, but the work is paused for now, so the app isn't built yet.",
       "highlights": [
-        "Flutter app targeting Android, iOS and desktop from one codebase."
+        "Planning stage: the customer booking and salon-partner flows are being worked out.",
+        "Paused for now. The GitHub repo is archived until the work resumes."
       ],
       "stack": [
         "Flutter",
-        "Dart",
-        "Material Design"
+        "Dart"
       ],
       "links": {
         "code": "https://github.com/bapanghosh0812/cutslot"
@@ -1636,7 +1713,8 @@
         "cut slot",
         "salon",
         "booking app"
-      ]
+      ],
+      "planned": true
     }
   ],
   "certificates": [
@@ -1686,19 +1764,6 @@
         "JavaScript"
       ],
       "text": "Internship completion — all three task levels, commended for dedication, coordination, communication and attention to detail."
-    },
-    {
-      "id": "cognifyz-offer",
-      "title": "Internship Offer Letter",
-      "issuer": "Cognifyz IT Solutions",
-      "date": "Aug 2026",
-      "type": "internship",
-      "credentialId": "CTI/A1/C410735",
-      "image": "cognifyz-offer",
-      "tags": [
-        "Web Development"
-      ],
-      "text": "Selected as a Web Development Intern for front-end and back-end work."
     },
     {
       "id": "oracle-genai",
@@ -1878,6 +1943,11 @@
   ],
   "updates": [
     {
+      "date": "2026-11-28",
+      "text": "Launched Halcyon, an installable AI weather app on React 19 and Cloudflare Workers (510 tests).",
+      "project": "halcyon"
+    },
+    {
       "date": "2026-11-21",
       "text": "Rebuilt this portfolio — new noir & gold design, Mini Bapan assistant and a live GitHub feed."
     },
@@ -1933,7 +2003,7 @@
         "kyun hire",
         "kyu hire"
       ],
-      "a": "Because he ships. Bapan co-built Rescuen and took it live on Google Play, completed two industry internships (Cognifyz, EDU TANTR), and has built {projects} projects — {live} of them live — across web, Android, Fire TV, fintech and AI. His work comes with production habits most freshers skip: tests (184 in Vitrine alone), CSP and rate limits, CI/CD, Docker and Kubernetes. He learns fast and owns things end to end."
+      "a": "Because he ships. Bapan led RESCUEN and took it live on Google Play, completed two industry internships (Cognifyz, EDU TANTR), and has built {projects} projects — {live} of them live — across web, Android, Fire TV, fintech and AI. His work comes with production habits most freshers skip: tests (184 in Vitrine alone), CSP and rate limits, CI/CD, Docker and Kubernetes. He learns fast and owns things end to end."
     },
     {
       "q": "Is Bapan a fresher? Does he have real experience?",
@@ -1947,7 +2017,7 @@
         "beginner",
         "anubhav"
       ],
-      "a": "He graduates in 2027, so on paper he's a fresher — but not a typical one. He has two completed internships, an app live on the Google Play Store built with a teammate, and production-grade projects with real security, testing and deployment. His projects follow the same habits teams expect in production: tests, CI/CD, security headers, rate limits and real deployments."
+      "a": "He graduates in 2027, so on paper he's a fresher — but not a typical one. He has two completed internships, an app live on the Google Play Store that he led as part of a three-person team, and production-grade projects with real security, testing and deployment. His projects follow the same habits teams expect in production: tests, CI/CD, security headers, rate limits and real deployments."
     },
     {
       "q": "When can he start?",
@@ -2038,7 +2108,7 @@
         "soft skill",
         "soft skills"
       ],
-      "a": "Definitely. Rescuen and Storyloom were both two-person team projects with clear ownership, and his Cognifyz internship certificate specifically commends his dedication, coordination, communication and attention to detail."
+      "a": "Definitely. RESCUEN (a team of three he led) and Storyloom (a team of two) both had clear ownership, and his Cognifyz internship certificate specifically commends his dedication, coordination, communication and attention to detail."
     },
     {
       "q": "Does he take freelance work?",

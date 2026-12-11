@@ -30,7 +30,7 @@ function hero(d) {
       <ul class="hero__meta" data-hero="9">
         <li>${icon("map-pin")}<span>${esc(p.location)}</span></li>
         <li>${icon("graduation-cap")}<span>B.Tech IT · BCET · 2027</span></li>
-        <li>${brand("googleplay")}<span>Rescuen — live on Google Play</span></li>
+        <li>${brand("googleplay")}<span>RESCUEN — live on Google Play</span></li>
       </ul>
     </div>
     <figure class="hero__visual" data-hero="5" data-tilt>
@@ -41,7 +41,7 @@ function hero(d) {
       <span class="orbit orbit--1" aria-hidden="true"></span>
       <span class="orbit orbit--2" aria-hidden="true"></span>
       <div class="float-card float-card--a">${brand("googleplay")}<span><b>Live</b> on Google Play</span></div>
-      <div class="float-card float-card--b"><b class="gold-text">${d.projects.length}</b><span>projects<br>built</span></div>
+      <div class="float-card float-card--b"><b class="gold-text">${d.counts.projects}</b><span>projects<br>built</span></div>
       <div class="float-card float-card--c">${icon("award")}<span><b>${d.certificates.length}</b> credentials</span></div>
     </figure>
   </div>
@@ -175,7 +175,7 @@ function work(d) {
   return `
 <section class="section work" id="projects" aria-labelledby="work-title">
   <div class="container">
-    ${sectionHead("03", "Projects", `<span id="work-title">${splitWords("Selected")} <em class="gold-text">${splitWords("work")}</em></span>`, `${d.projects.length} projects across web, Android, Fire TV, fintech and AI — ${d.projects.filter((p) => p.links.live || p.links.store).length} of them live. Open any case study for the architecture and the engineering decisions behind it.`)}
+    ${sectionHead("03", "Projects", `<span id="work-title">${splitWords("Selected")} <em class="gold-text">${splitWords("work")}</em></span>`, `${d.counts.projects} projects across web, Android, Fire TV, fintech and AI — ${d.counts.live} of them live. Open any case study for the architecture and the engineering decisions behind it.`)}
     <div class="features">
       ${feat.map(featured).join("")}
     </div>

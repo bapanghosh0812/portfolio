@@ -34,7 +34,7 @@ const decodeB64Rev = (s) => {
 export function visibleData(raw) {
   const projects = raw.projects.filter((p) => !p.hidden);
   const counts = {
-    projects: projects.length,
+    projects: projects.filter((p) => !p.planned).length, // a planned app is listed but not counted as built
     live: projects.filter((p) => p.links && (p.links.live || p.links.store)).length,
     certificates: raw.certificates.length,
   };
